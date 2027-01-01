@@ -24,7 +24,7 @@ Multi-page **Power BI** customer churn analytics and retention risk dashboard an
 ├── 2-Telco-Customer-Churn-prob.csv               # Source dataset with Churn_Prob & Risk (7,043 rows)
 ├── Telecom Retention - Business Understanding (1).pdf  # Business framing & churn strategy guide
 ├── Telecom Customer Churn Analysis.pptx          # Executive presentation deck (8 slides)
-├── PROJECT_REPORT.md                             # Detailed analytical project report
+├── PROJECT_REPORT.pdf                            # Detailed analytical project report
 └── README.md                                     # Project overview and usage guide
 ```
 
@@ -41,7 +41,7 @@ Multi-page **Power BI** customer churn analytics and retention risk dashboard an
 1. Clone or download this repository.
 2. Open `2-churn-rate-analysis-power-bi-project.pbix` in **Power BI Desktop** (also check `DASH.pbix` and `Practice.pbix`).
 3. If prompted to refresh data, point the CSV source path to your local `2-Telco-Customer-Churn-prob.csv`.
-4. Read `PROJECT_REPORT.md` and `Telecom Customer Churn Analysis.pptx` for full churn insights and retention strategies.
+4. Read `PROJECT_REPORT.pdf` and `Telecom Customer Churn Analysis.pptx` for full churn insights and retention strategies.
 
 ## Tools & Technologies
 
